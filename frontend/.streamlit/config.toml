@@ -1,0 +1,19 @@
+
+# Look of the page: a hotel front desk (the matching colours of style.css)
+[theme]
+base = "light"
+primaryColor = "#5B2A55"
+backgroundColor = "#FBF9FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#33202F"
+showWidgetBorder = true
+borderColor = "#D8C6D4"
+baseRadius = "small"
+font = "Atkinson Hyperlegible:https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+headingFont = "Bowlby One:https://fonts.googleapis.com/css2?family=Bowlby+One&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#F5EDF3"
+
+[client]
+toolbarMode = "viewer"
