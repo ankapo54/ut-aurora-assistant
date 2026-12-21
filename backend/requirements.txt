@@ -1,0 +1,20 @@
+# FIX: every version is pinned to the one used in this notebook
+
+# Web server
+flask==3.1.3
+Werkzeug==3.1.8
+gunicorn==26.2.0
+
+# Retrieval (same versions as the notebook; PyTorch is installed in the Dockerfile)
+langchain-core==1.9.5
+langchain-community==0.4.2
+langchain-huggingface==1.2.2
+sentence-transformers==6.1.0
+transformers==5.16.1
+faiss-cpu==1.15.0
+rank-bm25==0.2.2
+numpy==2.5.5
+
+# Generation
+langchain-openai==1.6.1
+openai==3.74.1
